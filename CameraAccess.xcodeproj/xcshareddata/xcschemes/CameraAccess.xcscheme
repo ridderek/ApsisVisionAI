@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Scheme
+   LastUpgradeVersion = "1640"
+   version = "1.7">
+   <BuildAction
+      parallelizeBuildables = "YES"
+      buildImplicitDependencies = "YES"
+      buildArchitectures = "Automatic">
+      <PreActions>
+         <ExecutionAction
+            ActionType = "Xcode.IDEStandardExecutionActionsCore.ExecutionActionType.ShellScriptAction">
+            <ActionContent
+               title = "Run Script"
+               scriptText = "# Type a set -u&#10;&#10;echo &quot;[WebRTC PreAction Patch] BUILT_PRODUCTS_DIR=${BUILT_PRODUCTS_DIR}&quot;&#10;echo &quot;[WebRTC PreAction Patch] CONFIGURATION=${CONFIGURATION}&quot;&#10;echo &quot;[WebRTC PreAction Patch] PLATFORM_NAME=${PLATFORM_NAME}&quot;&#10;&#10;patch_one () {&#10;  local FW=&quot;$1&quot;&#10;  local HDR=&quot;${FW}/Headers&quot;&#10;&#10;  echo &quot;[WebRTC PreAction Patch] Checking ${FW}&quot;&#10;  if [ ! -d &quot;${FW}&quot; ]; then&#10;    echo &quot;[WebRTC PreAction Patch] Not found (skip)&quot;&#10;    return 0&#10;  fi&#10;  if [ ! -d &quot;${HDR}&quot; ]; then&#10;    echo &quot;[WebRTC PreAction Patch] No Headers dir (skip)&quot;&#10;    return 0&#10;  fi&#10;  if [ ! -f &quot;${HDR}/RTCMacros.h&quot; ]; then&#10;    echo &quot;[WebRTC PreAction Patch] RTCMacros.h missing (skip)&quot;&#10;    return 0&#10;  fi&#10;&#10;  mkdir -p &quot;${HDR}/sdk/objc/base&quot;&#10;&#10;  if [ ! -e &quot;${HDR}/sdk/objc/base/RTCMacros.h&quot; ]; then&#10;    ln -sf &quot;${HDR}/RTCMacros.h&quot; &quot;${HDR}/sdk/objc/base/RTCMacros.h&quot;&#10;    echo &quot;[WebRTC PreAction Patch] Linked RTCMacros.h -&gt; sdk/objc/base/RTCMacros.h&quot;&#10;  else&#10;    echo &quot;[WebRTC PreAction Patch] Already present&quot;&#10;  fi&#10;}&#10;&#10;# Likely locations&#10;patch_one &quot;${BUILT_PRODUCTS_DIR}/WebRTC.framework&quot;&#10;patch_one &quot;${BUILT_PRODUCTS_DIR}/PackageFrameworks/WebRTC.framework&quot;&#10;&#10;echo &quot;[WebRTC PreAction Patch] Done&quot;&#10;exit 0&#10; or drag a script file from your workspace to insert its path.&#10;">
+               <EnvironmentBuildable>
+                  <BuildableReference
+                     BuildableIdentifier = "primary"
+                     BlueprintIdentifier = "8A8A8A8A8A8A8A8A8A8A8A8A"
+                     BuildableName = "CameraAccess.app"
+                     BlueprintName = "CameraAccess"
+                     ReferencedContainer = "container:CameraAccess.xcodeproj">
+                  </BuildableReference>
+               </EnvironmentBuildable>
+            </ActionContent>
+         </ExecutionAction>
+      </PreActions>
+      <BuildActionEntries>
+         <BuildActionEntry
+            buildForTesting = "YES"
+            buildForRunning = "YES"
+            buildForProfiling = "YES"
+            buildForArchiving = "YES"
+            buildForAnalyzing = "YES">
+            <BuildableReference
+               BuildableIdentifier = "primary"
+               BlueprintIdentifier = "8A8A8A8A8A8A8A8A8A8A8A8A"
+               BuildableName = "CameraAccess.app"
+               BlueprintName = "CameraAccess"
+               ReferencedContainer = "container:CameraAccess.xcodeproj">
+            </BuildableReference>
+         </BuildActionEntry>
+      </BuildActionEntries>
+   </BuildAction>
+   <TestAction
+      buildConfiguration = "Debug"
+      selectedDebuggerIdentifier = "Xcode.DebuggerFoundation.Debugger.LLDB"
+      selectedLauncherIdentifier = "Xcode.DebuggerFoundation.Launcher.LLDB"
+      shouldUseLaunchSchemeArgsEnv = "YES"
+      shouldAutocreateTestPlan = "YES">
+      <Testables>
+         <TestableReference
+            skipped = "NO"
+            parallelizable = "YES">
+            <BuildableReference
+               BuildableIdentifier = "primary"
+               BlueprintIdentifier = "E699CC942E8150670052C240"
+               BuildableName = "CameraAccessTests.xctest"
+               BlueprintName = "CameraAccessTests"
+               ReferencedContainer = "container:CameraAccess.xcodeproj">
+            </BuildableReference>
+         </TestableReference>
+      </Testables>
+   </TestAction>
+   <LaunchAction
+      buildConfiguration = "Debug"
+      selectedDebuggerIdentifier = "Xcode.DebuggerFoundation.Debugger.LLDB"
+      selectedLauncherIdentifier = "Xcode.DebuggerFoundation.Launcher.LLDB"
+      launchStyle = "0"
+      useCustomWorkingDirectory = "NO"
+      ignoresPersistentStateOnLaunch = "NO"
+      debugDocumentVersioning = "YES"
+      debugServiceExtension = "internal"
+      allowLocationSimulation = "YES">
+      <BuildableProductRunnable
+         runnableDebuggingMode = "0">
+         <BuildableReference
+            BuildableIdentifier = "primary"
+            BlueprintIdentifier = "8A8A8A8A8A8A8A8A8A8A8A8A"
+            BuildableName = "CameraAccess.app"
+            BlueprintName = "CameraAccess"
+            ReferencedContainer = "container:CameraAccess.xcodeproj">
+         </BuildableReference>
+      </BuildableProductRunnable>
+   </LaunchAction>
+   <ProfileAction
+      buildConfiguration = "Release"
+      shouldUseLaunchSchemeArgsEnv = "YES"
+      savedToolIdentifier = ""
+      useCustomWorkingDirectory = "NO"
+      debugDocumentVersioning = "YES">
+      <BuildableProductRunnable
+         runnableDebuggingMode = "0">
+         <BuildableReference
+            BuildableIdentifier = "primary"
+            BlueprintIdentifier = "8A8A8A8A8A8A8A8A8A8A8A8A"
+            BuildableName = "CameraAccess.app"
+            BlueprintName = "CameraAccess"
+            ReferencedContainer = "container:CameraAccess.xcodeproj">
+         </BuildableReference>
+      </BuildableProductRunnable>
+   </ProfileAction>
+   <AnalyzeAction
+      buildConfiguration = "Debug">
+   </AnalyzeAction>
+   <ArchiveAction
+      buildConfiguration = "Release"
+      revealArchiveInOrganizer = "YES">
+   </ArchiveAction>
+</Scheme>

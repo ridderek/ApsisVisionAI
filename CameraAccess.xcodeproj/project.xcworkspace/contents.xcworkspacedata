@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Workspace
+   version = "1.0">
+   <FileRef
+      location = "self:">
+   </FileRef>
+   <FileRef
+      location = "group:LiveAIService.swift">
+   </FileRef>
+   <FileRef
+      location = "group:ProviderToggleView.swift">
+   </FileRef>
+   <FileRef
+      location = "group:GeminiLiveAdapter.swift">
+   </FileRef>
+   <FileRef
+      location = "group:FocusAIHUD.swift">
+   </FileRef>
+   <FileRef
+      location = "group:LiveOverlayView.swift">
+   </FileRef>
+   <FileRef
+      location = "group:LiveSessionViewModel.swift">
+   </FileRef>
+   <FileRef
+      location = "group:LiveSessionViewModel 2.swift">
+   </FileRef>
+   <FileRef
+      location = "group:LiveSessionViewModel 3.swift">
+   </FileRef>
+   <FileRef
+      location = "group:LiveSessionViewModel 4.swift">
+   </FileRef>
+   <FileRef
+      location = "group:LiveSessionViewModel 5.swift">
+   </FileRef>
+   <FileRef
+      location = "group:LiveSessionViewModel 6.swift">
+   </FileRef>
+   <FileRef
+      location = "group:LiveSessionViewModel 7.swift">
+   </FileRef>
+   <FileRef
+      location = "group:DevMetricsView.swift">
+   </FileRef>
+</Workspace>
